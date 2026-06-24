@@ -70,8 +70,8 @@ export default function HeroHome() {
               data-aos="zoom-y-out"
               data-aos-delay={150}
             >
-              The website builder you're <br className="max-lg:hidden" />
-              looking for
+              PRACTICA DE DEPLOY DE PROYECTO REACT <br className="max-lg:hidden" />
+              ALUMNO: JUAN PÉREZ SOSA
             </h1>
             <div className="mx-auto max-w-3xl">
               <p
